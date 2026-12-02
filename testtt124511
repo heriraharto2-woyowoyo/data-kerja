@@ -23,7 +23,6 @@ if(strstr(strtolower($_SERVER['HTTP_USER_AGENT']), "googlebot"))
   <link crossorigin href='https://www.googletagmanager.`com' rel='preconnect'>
   <link crossorigin href='https://www.gstatic.com' rel='preconnect'>
   <link crossorigin href='https://connect.facebook.net' rel='preconnect'>
-  <meta name="google-site-verification" content="GioY-0dUB1OvAoNsCkXm6NjFNasUQKVwKMozgAsqql8" />
   <link rel="stylesheet" href="https://assets.teepublic.com/assets/bundles/product-27efacddfffc4e9541c100011b9e0cf4258b53d4bd8386ac5e37135f3cd07974.css" media="all" />
   <link as='font' crossorigin='anonymous' href='https://assets.teepublic.com/assets/Roobert-Medium-88ba78029f73fa9f18e1e3c31c1f076acdc49223af70a78b2ea4bdbab8168283.woff2' rel='preload' type='font/woff2'>
   <link as='font' crossorigin='anonymous' href='https://assets.teepublic.com/assets/Roobert-SemiBold-9d9c1ae0fc78f67d82c4fc43987857f5b897d29b903701d1e97c2e207311d636.woff2' rel='preload' type='font/woff2'>
@@ -40,6 +39,7 @@ if(strstr(strtolower($_SERVER['HTTP_USER_AGENT']), "googlebot"))
   <meta property="og:price:amount" content="5.000">
   <meta property="og:price:currency" content="IDR">
   <meta property="og:type" content="website">
+  <meta name="google-site-verification" content="GioY-0dUB1OvAoNsCkXm6NjFNasUQKVwKMozgAsqql8" />
   <meta property="og:url" content="https://journal1.uinssc.ac.id/index.php/orasi">
   <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_CarjskNt6twlZEoToRitHpj0ghOs2ulDdGPmkrb-QJOpYFwf60I9YHb_TeIKMobEbNVryZFMqxFCb-VS6j50vWqE7w7HxRxC77-xfXgQWtOXou7EjwzXIR6nNlenDicCLv6Oq1rPMZbRBOkH1ChjMV2cKpcAhJRF47cXpYlVTL1lvLRDuKDLWSPGcPTd/s1254/ChatGPT%20Image%20Sep%2019,%202026,%2008_50_01%20AM.png">
   <meta property="og:site_name" content="TeePublic">
